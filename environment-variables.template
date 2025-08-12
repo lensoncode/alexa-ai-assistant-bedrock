@@ -1,0 +1,17 @@
+# AWS Configuration
+AWS_REGION=eu-central-1
+AWS_ACCOUNT_ID=YOUR_ACCOUNT_ID_HERE
+
+# Alexa Configuration
+ALEXA_API_KEY=YOUR_GENERATED_API_KEY_HERE
+
+# Backend Configuration (for Alexa Lambda)
+BACKEND_HOST=YOUR_EB_ENVIRONMENT_URL_HERE
+BACKEND_PORT=80
+BACKEND_PROTOCOL=http
+
+# Spring Boot Backend Configuration (for Elastic Beanstalk)
+AWS_BEDROCK_MODEL_ID=anthropic.claude-3-haiku-20240307-v1:0
+
+# Email for notifications
+NOTIFICATION_EMAIL=your-email@example.com

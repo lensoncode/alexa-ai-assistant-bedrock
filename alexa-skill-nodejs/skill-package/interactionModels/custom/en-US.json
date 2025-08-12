@@ -1,0 +1,44 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "ai assistant",
+      "intents": [
+        {
+          "name": "AskChatGPTIntent",
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "ask chatgpt {question}",
+            "ask {question}",
+            "what is {question}",
+            "tell me about {question}",
+            "explain {question}",
+            "how do I {question}",
+            "what are {question}",
+            "can you help me with {question}",
+            "I want to know about {question}",
+            "search for {question}",
+            "find information about {question}"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        }
+      ],
+      "types": []
+    }
+  }
+}

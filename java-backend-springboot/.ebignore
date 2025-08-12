@@ -1,0 +1,15 @@
+# Include the JAR file
+!target/*.jar
+
+# Exclude everything else in target except the JAR
+target/classes/
+target/generated-sources/
+target/maven-archiver/
+target/maven-status/
+target/*.jar.original
+
+# Exclude other unnecessary files
+*.git*
+*.log
+backend.log
+

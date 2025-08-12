@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": true,
+    "sessionId": "test-session",
+    "application": {"applicationId": "test-app"},
+    "user": {"userId": "test-user"}
+  },
+  "request": {
+    "type": "IntentRequest",
+    "requestId": "test-request",
+    "intent": {
+      "name": "AskChatGPTIntent",
+      "slots": {
+        "question": {
+          "name": "question",
+          "value": "tell me a joke"
+        }
+      }
+    }
+  }
+}

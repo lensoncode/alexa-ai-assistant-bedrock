@@ -1,0 +1,38 @@
+{
+  "manifest": {
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:eu-central-1:076630855431:function:alexa-chatgpt-skill"
+        }
+      }
+    },
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "AI Assistant",
+          "summary": "Ask questions to an AI assistant powered by Claude",
+          "description": "This skill allows you to ask questions to an AI assistant powered by Claude. Simply say 'Ask ChatGPT' followed by your question.",
+          "examplePhrases": [
+            "Alexa, ask AI Assistant what is artificial intelligence?",
+            "Alexa, ask AI Assistant to explain quantum computing",
+            "Alexa, ask AI Assistant how to make pasta"
+          ],
+          "keywords": [
+            "AI",
+            "assistant",
+            "chatgpt",
+            "claude",
+            "questions",
+            "help"
+          ]
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Test the skill by asking various questions using the 'Ask ChatGPT' phrase.",
+      "category": "EDUCATION_AND_REFERENCE",
+      "distributionCountries": []
+    }
+  }
+}
